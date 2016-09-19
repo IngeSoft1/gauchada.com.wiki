@@ -8,4 +8,4 @@
 ### [1. Cuestionario](https://drive.google.com/open?id=1BPTKvftP6p8xoWDj46RrgGF6V5RZxyOgdgl2iRY7GFY)
 
 ## _Especificación de Requerimientos de Software_
-### [1. SRS](https://drive.google.com/open?id=0BxEPnhXPz6P2R3pNdk42emZFODg)
+### [1. SRS](https://drive.google.com/open?id=1XcC3hkbI0Dg6vTSV6pcRnh4UkFEAj33qmrlQC9xiuqk)
