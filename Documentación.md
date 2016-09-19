@@ -1,7 +1,11 @@
-### Entrevista 1
+## _Entrevistas_
+### 1.  Entrevista 1
 
-### Entrevista 2
+### 2.  Entrevista 2
 
-### Cuestionario 1
 
-### SRS
+## _Cuestionarios_
+### 1. Cuestionario 1
+
+## _Especificación de Requerimientos de Software_
+### 1. SRS
