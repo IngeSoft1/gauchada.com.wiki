@@ -9,6 +9,6 @@ Se terminaron 4 historias de usuario:
 
 7/11/16
 
-Como usuario registradp/administrador quiero visualziar gauchadas
-Como usuario no registrado quiero visualizar gauchada
-Como usuario administrado quiero ver el listado de logros
+-Como usuario registradp/administrador quiero visualziar gauchadas
+-Como usuario no registrado quiero visualizar gauchada
+-Como usuario administrado quiero ver el listado de logros
