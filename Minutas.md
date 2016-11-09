@@ -14,3 +14,9 @@ Se terminaron 4 historias de usuario:
 -Como usuario administrado quiero ver el listado de logros
 -Como usuario registrado/administrador quiero visualizar el detalle de una gauchada
 -Como usuario no registrado quiero visualizar el detalle de una gauchada
+
+8/11/16
+
+-como usuario administrador quiero crear logros
+-como usuario administrador quiero modificar los logros
+-se realizo el estilo de la pagina
