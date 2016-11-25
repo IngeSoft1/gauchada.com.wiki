@@ -1,4 +1,16 @@
+
 IngeSoft
+
+24/11/16
+-Se completo la postulacion de los usuarios a las gauchadas
+-Se completo la aceptacion de usuario para que realice gauchada
+
+22/11/16
+-Se completo el editar perfil del usuario
+
+20/11/16
+-Se corrigio historia de usuario rechzada del primer sprint
+
 
 11/11/16
 
