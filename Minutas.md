@@ -43,14 +43,16 @@ Se terminaron 4 historias de usuario:
 
 28/11/16
 
-Se realizaron 4 historias de usuario:
+Se realizaron 5 historias de usuario:
 -Como usuario registrado/ administrador quiero realizar comentarios.
 -Como usuario registrado/ administrador quiero visualizar comentarios.
--Como usuario registrado/Administrador quiero responder comentarios
--Como usuario no registrado quiero ver comentarios y respuestas
+-Como usuario registrado/Administrador quiero responder comentarios.
+-Como usuario no registrado quiero ver comentarios y respuestas.
+-Como usuario registrado quiero ver el listado de mis gauchadas actuales.
 
 
 Ademas, se corrigió la historia correspondiente a la tarjeta de crédito. 
+-Como usuario registrado/no registrado/administrador quiero publicar gauchada.
 -Como usuario registrado/no registrado/administrador quiero publicar gauchada.
 
 
