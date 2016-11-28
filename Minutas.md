@@ -42,6 +42,7 @@ Se terminaron 4 historias de usuario:
 -Como usuario administrador quiero cerrar sesion.
 
 28/11/16
+
 Se realizaron 4 historias de usuario:
 -Como usuario registrado/ administrador quiero realizar comentarios.
 -Como usuario registrado/ administrador quiero visualizar comentarios.
