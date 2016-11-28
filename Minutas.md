@@ -50,7 +50,7 @@ Se realizaron 4 historias de usuario:
 -Como usuario no registrado quiero ver comentarios y respuestas
 
 
-Ademas, se corrigió la historia de correspondiente a la tarjeta de crédito. 
+Ademas, se corrigió la historia correspondiente a la tarjeta de crédito. 
 -Como usuario registrado/no registrado/administrador quiero publicar gauchada.
 
 
