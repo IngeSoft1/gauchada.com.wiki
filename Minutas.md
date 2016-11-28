@@ -41,4 +41,15 @@ Se terminaron 4 historias de usuario:
 -Como usuario registrado/administrador quiero iniciar sesion.
 -Como usuario administrador quiero cerrar sesion.
 
+28/11/16
+Se realizaron 4 historias de usuario:
+-Como usuario registrado/ administrador quiero realizar comentarios.
+-Como usuario registrado/ administrador quiero visualizar comentarios.
+-Como usuario registrado/Administrador quiero responder comentarios
+-Como usuario no registrado quiero ver comentarios y respuestas
+
+
+Ademas, se corrigió la historiad e la tarjeta de credito. 
+-Como usuario registrado/no registrado/administrador quiero publicar gauchada.
+
 
