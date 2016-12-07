@@ -49,10 +49,19 @@ Se realizaron 5 historias de usuario:
 -Como usuario registrado/Administrador quiero responder comentarios.
 -Como usuario no registrado quiero ver comentarios y respuestas.
 -Como usuario registrado quiero ver el listado de mis gauchadas actuales.
-
+-Como usuario registrado quiero ver el listado del historial de gauchadas que hice
 
 Ademas, se corrigió la historia correspondiente a la tarjeta de crédito. 
 -Como usuario registrado/no registrado/administrador quiero publicar gauchada.
--Como usuario registrado/no registrado/administrador quiero publicar gauchada.
+-Como usuario administrador quiero ver estadísticas de gauchadas por fecha
 
-
+7/12/16
+-Como usuario registrado/ administrador quiero filtrar gauchadas por título/descripción
+-Como usuario registrado/ no registrado/administrador quiero filtrar gauchadas por ciudad
+-Como usuario registrado/ administrador quiero comprar puntos.
+-Como usuario registrado/ administrador quiero informar cumplimiento de gauchada.
+-Como usuario registrado/ administrador quiero visitar información de contacto.
+-Como usuario no registrado quiero visitar información de contacto.
+-Como usuario registrado quiero ver el listado de gauchadas en las que soy candidato
+-Como usuario administrador quiero controlar comentarios.
+-Como usuario administrador quiero controlar publicaciones de gauchadas.
